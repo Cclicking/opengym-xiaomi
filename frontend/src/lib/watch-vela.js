@@ -1,8 +1,8 @@
 import { isAndroid } from './mobile.js'
-import { setSpanAt, supersetUnits } from './history.js'
+import { setSpanAt, supersetUnits } from './history.ts'
 import { pyramidRestFor } from './pyramid.js'
 import { ownSetRest, restSecFor, sideRestFor, transitionRestFor, warmupRestSecFor } from './supersetFlow.js'
-import { buildSnapshot, startLinkSync } from './watch-sync.js'
+import { buildSnapshot, startLinkSync } from './watch-sync.ts'
 import { mergeVelaRecognition } from './watch-settings.js'
 
 export function velaSnapshot(S, options) {

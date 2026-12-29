@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, expect, it, vi } from 'vitest'
-import { ackedIds, applyEvents, bindWatchActions, bindWatchAppActions, patchSetIn, _resetWatchSync } from './watch-sync.js'
+import { ackedIds, applyEvents, bindWatchActions, bindWatchAppActions, patchSetIn, _resetWatchSync } from './watch-sync.ts'
 import { startVelaSync, velaSnapshot, velaStatus } from './watch-vela.js'
 import { readWatchPrefs, setVelaRecognition, writeWatchPrefs } from './watch-settings.js'
 
